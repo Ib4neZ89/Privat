@@ -1,1 +1,2 @@
 Fortschritt: Skill session-fortschritt, Seite https://claude.ai/artifact/RcMyLLdygBVMieSaE4jLbi
+Fortschritt Session „Kegelbahnen Voerde/Dinslaken“ (Recherche Kegelbahnen): Skill session-fortschritt, Seite https://claude.ai/artifact/RQhcHajKMHtNm3CH4GLQJS. Den Skill laden, bevor ein Auftrag bearbeitet wird, auch nach Neustart, Wiederaufnahme oder Verdichtung; er regelt, welche Session auf welcher Seite schreibt.
