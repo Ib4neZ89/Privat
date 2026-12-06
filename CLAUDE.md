@@ -1,1 +1,2 @@
 Fortschritt: Skill session-fortschritt, Seite https://claude.ai/artifact/RcMyLLdygBVMieSaE4jLbi
+Fortschritt Session „Kochbuch“ (Rezepte, Kochgrundlagen, Grill, Fleischer, Bäcker, Konditor): Skill session-fortschritt, Seite https://claude.ai/artifact/Dvmm9RFdhEy6WK8ZMc3qLp. Den Skill laden, bevor ein Auftrag bearbeitet wird, auch nach Neustart, Wiederaufnahme oder Verdichtung; er regelt, welche Session auf welcher Seite schreibt.
