@@ -82,6 +82,9 @@ Aus dem Gesprächsverlauf (sonst nirgends im Repo):
 - **Eigene Fortschrittsseite je Session** („Auf jeden Fall eigene Seite anlegen!“, 20.11.2026). Nie auf der Seite
   der Session „Abrechnung“ schreiben.
 
+- **Master-Sessions (08.12.2026):** An Master-Sessions (z. B. „Skill-Master: Session-Fortschritt“) darf immer
+  geantwortet werden, aber **nur auf deren Aufforderung**, nie unaufgefordert. Steht auch in `CLAUDE.md`.
+
 Aus `CLAUDE.md` (Stand vor dem Umzug):
 - Je Session eine Zeile „Fortschritt Session „<Name>“ (<Thema>): Skill session-fortschritt, Seite <URL>“.
 
